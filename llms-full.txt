@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1132
+- Total current docs pages: 1144
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -517,6 +517,12 @@
 - https://seatunnel.apache.org/docs/getting-started/recipes/mysql-to-hdfs
 - https://seatunnel.apache.org/docs/getting-started/recipes/postgresql-cdc-to-iceberg
 - https://seatunnel.apache.org/docs/getting-started/submit-job-to-remote-zeta-cluster
+- https://seatunnel.apache.org/docs/getting-started/yarn
+- https://seatunnel.apache.org/docs/getting-started/yarn/configuration
+- https://seatunnel.apache.org/docs/getting-started/yarn/hybrid-cluster-mode
+- https://seatunnel.apache.org/docs/getting-started/yarn/local-mode
+- https://seatunnel.apache.org/docs/getting-started/yarn/operations
+- https://seatunnel.apache.org/docs/getting-started/yarn/separated-cluster-mode
 - https://seatunnel.apache.org/docs/introduction/about
 - https://seatunnel.apache.org/docs/introduction/concepts/config
 - https://seatunnel.apache.org/docs/introduction/concepts/connector-v2-features
@@ -1085,6 +1091,12 @@
 - https://seatunnel.apache.org/zh-CN/docs/getting-started/recipes/mysql-to-hdfs
 - https://seatunnel.apache.org/zh-CN/docs/getting-started/recipes/postgresql-cdc-to-iceberg
 - https://seatunnel.apache.org/zh-CN/docs/getting-started/submit-job-to-remote-zeta-cluster
+- https://seatunnel.apache.org/zh-CN/docs/getting-started/yarn
+- https://seatunnel.apache.org/zh-CN/docs/getting-started/yarn/configuration
+- https://seatunnel.apache.org/zh-CN/docs/getting-started/yarn/hybrid-cluster-mode
+- https://seatunnel.apache.org/zh-CN/docs/getting-started/yarn/local-mode
+- https://seatunnel.apache.org/zh-CN/docs/getting-started/yarn/operations
+- https://seatunnel.apache.org/zh-CN/docs/getting-started/yarn/separated-cluster-mode
 - https://seatunnel.apache.org/zh-CN/docs/introduction/about
 - https://seatunnel.apache.org/zh-CN/docs/introduction/concepts/config
 - https://seatunnel.apache.org/zh-CN/docs/introduction/concepts/connector-v2-features
