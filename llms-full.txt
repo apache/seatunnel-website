@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1144
+- Total current docs pages: 1150
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -126,6 +126,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-typeform
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-wechat
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-woocommerce
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-wordpress
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-zendesk
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-hudi
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-hugegraph
@@ -411,6 +412,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/Web3j
 - https://seatunnel.apache.org/docs/connectors/source/WebSocket
 - https://seatunnel.apache.org/docs/connectors/source/WooCommerce
+- https://seatunnel.apache.org/docs/connectors/source/WordPress
 - https://seatunnel.apache.org/docs/connectors/source/Zendesk
 - https://seatunnel.apache.org/docs/connectors/type-schema-faq
 - https://seatunnel.apache.org/docs/developer/anydoc-document-parser-poc
@@ -531,6 +533,7 @@
 - https://seatunnel.apache.org/docs/introduction/concepts/metadata-spi
 - https://seatunnel.apache.org/docs/introduction/concepts/schema-feature
 - https://seatunnel.apache.org/docs/introduction/configuration/config-encryption-decryption
+- https://seatunnel.apache.org/docs/introduction/configuration/dirty-data
 - https://seatunnel.apache.org/docs/introduction/configuration/error-handling
 - https://seatunnel.apache.org/docs/introduction/configuration/JobEnvConfig
 - https://seatunnel.apache.org/docs/introduction/configuration/metalake
@@ -700,6 +703,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-typeform
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-wechat
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-woocommerce
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-wordpress
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-zendesk
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-hudi
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-hugegraph
@@ -985,6 +989,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Web3j
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/WebSocket
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/WooCommerce
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/WordPress
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Zendesk
 - https://seatunnel.apache.org/zh-CN/docs/connectors/type-schema-faq
 - https://seatunnel.apache.org/zh-CN/docs/developer/anydoc-document-parser-poc
@@ -1105,6 +1110,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/introduction/concepts/metadata-spi
 - https://seatunnel.apache.org/zh-CN/docs/introduction/concepts/schema-feature
 - https://seatunnel.apache.org/zh-CN/docs/introduction/configuration/config-encryption-decryption
+- https://seatunnel.apache.org/zh-CN/docs/introduction/configuration/dirty-data
 - https://seatunnel.apache.org/zh-CN/docs/introduction/configuration/error-handling
 - https://seatunnel.apache.org/zh-CN/docs/introduction/configuration/JobEnvConfig
 - https://seatunnel.apache.org/zh-CN/docs/introduction/configuration/metalake

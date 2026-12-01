@@ -3441,6 +3441,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-wordpress</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-zendesk</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4866,6 +4871,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/source/WordPress</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/zh-CN/docs/connectors/source/Zendesk</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -5462,6 +5472,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/zh-CN/docs/introduction/configuration/config-encryption-decryption</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/zh-CN/docs/introduction/configuration/dirty-data</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
