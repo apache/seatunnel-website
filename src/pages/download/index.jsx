@@ -17,8 +17,9 @@ const getLastPath = path => {
 export default function () {
     const {i18n: {currentLocale}} = useDocusaurusContext();
     const isChinese = currentLocale === 'zh-CN';
-    const advisoryUrl = 'https://www.openwall.com/lists/oss-security/2026/11/18/3';
-    const cliUrl = '/docs/3.1.0/engines/zeta/user-command/';
+    const retirementUrl = 'https://mail-archive.com/dev%40seatunnel.apache.org/msg01327.html';
+    const advisoryUrl = 'https://www.cve.org/CVERecord?id=CVE-2026-128981';
+    const cliUrl = `${isChinese ? '/zh-CN' : ''}/docs/3.1.0/engines/zeta/user-command/`;
     return (
         <Layout>
             <div className="main">
@@ -104,15 +105,18 @@ export default function () {
                     {isChinese ? (
                         <p>
                             <strong>Apache SeaTunnel Web 子仓库已退役，不再维护。</strong>
-                            此变更不影响 Apache SeaTunnel 主项目。请使用 <a href={cliUrl}>SeaTunnel Engine 客户端命令行</a>管理同步作业。
+                            详见 <a href={retirementUrl}>退役公告</a>。此变更不影响 Apache SeaTunnel 主项目。请使用 <a href={cliUrl}>SeaTunnel Engine 客户端命令行</a>管理同步作业。
+                            请勿部署 SeaTunnel Web 1.0.2。详情请参阅 <a href={advisoryUrl}>CVE-2026-128981 安全公告</a>。
                             以下版本仅供历史查阅。
                         </p>
                     ) : (
                         <p>
                             <strong>Apache SeaTunnel Web sub-project has been retired and is no longer maintained.</strong>
+                            {' '}See the <a href={retirementUrl}>retirement announcement</a>.
                             The Apache SeaTunnel project is not affected by this retirement.
                             Use the <a href={cliUrl}>SeaTunnel Engine client command line</a> to manage jobs.
-                            Releases below are listed for historical reference only.
+                            {' '}Do not deploy SeaTunnel Web 1.0.2. See the <a href={advisoryUrl}>CVE-2026-128981 security advisory</a>.
+                            {' '}Releases below are listed for historical reference only.
                         </p>
                     )}
                     <table className="version-table">
