@@ -3316,6 +3316,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-aha</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-airtable</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3412,6 +3417,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-shopify</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-solr</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -4211,6 +4221,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/sink/Solr</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/sink/SqlServer</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4257,6 +4272,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/source/Activemq</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/source/Aha</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
