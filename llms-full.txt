@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1166
+- Total current docs pages: 1170
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -105,6 +105,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-airtable
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-amplitude
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-asana
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-aws-cloudtrail
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-base
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-datadog
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-feishu
@@ -302,6 +303,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/AmazonSqs
 - https://seatunnel.apache.org/docs/connectors/source/Amplitude
 - https://seatunnel.apache.org/docs/connectors/source/Asana
+- https://seatunnel.apache.org/docs/connectors/source/AwsCloudTrail
 - https://seatunnel.apache.org/docs/connectors/source/AzureCosmosDB
 - https://seatunnel.apache.org/docs/connectors/source/AzureEventHubs
 - https://seatunnel.apache.org/docs/connectors/source/AzureQueueStorage
@@ -690,6 +692,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-airtable
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-amplitude
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-asana
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-aws-cloudtrail
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-base
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-datadog
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-feishu
@@ -887,6 +890,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/AmazonSqs
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Amplitude
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Asana
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/AwsCloudTrail
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/AzureCosmosDB
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/AzureEventHubs
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/AzureQueueStorage
