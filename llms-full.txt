@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1170
+- Total current docs pages: 1174
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -176,6 +176,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-tdengine
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-tiktok-ads
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-typesense
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-udp
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-web3j
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-websocket
 - https://seatunnel.apache.org/docs/connectors/common-options/sink-common-options
@@ -417,6 +418,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/TikTokAds
 - https://seatunnel.apache.org/docs/connectors/source/Typeform
 - https://seatunnel.apache.org/docs/connectors/source/Typesense
+- https://seatunnel.apache.org/docs/connectors/source/UDP
 - https://seatunnel.apache.org/docs/connectors/source/Vertica
 - https://seatunnel.apache.org/docs/connectors/source/Vitess-CDC
 - https://seatunnel.apache.org/docs/connectors/source/Web3j
@@ -763,6 +765,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-tdengine
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-tiktok-ads
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-typesense
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-udp
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-web3j
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-websocket
 - https://seatunnel.apache.org/zh-CN/docs/connectors/common-options/sink-common-options
@@ -1004,6 +1007,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/TikTokAds
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Typeform
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Typesense
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/UDP
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Vertica
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Vitess-CDC
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Web3j
