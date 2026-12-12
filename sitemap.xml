@@ -3291,6 +3291,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-google-search-console</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-google-sheets</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3352,6 +3357,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-feishu</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-freshdesk</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -4451,6 +4461,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/source/Freshdesk</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/source/FtpFile</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4487,6 +4502,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/source/GooglePubSub</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/source/GoogleSearchConsole</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

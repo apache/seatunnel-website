@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1174
+- Total current docs pages: 1182
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -96,6 +96,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-google-bigtable
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-google-firestore
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-google-pubsub
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-google-search-console
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-google-sheets
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-graphql
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-hbase
@@ -109,6 +110,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-base
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-datadog
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-feishu
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-freshdesk
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-github
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-gitlab
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-intercom
@@ -328,6 +330,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/FakeSource
 - https://seatunnel.apache.org/docs/connectors/source/Firebase
 - https://seatunnel.apache.org/docs/connectors/source/Fluss
+- https://seatunnel.apache.org/docs/connectors/source/Freshdesk
 - https://seatunnel.apache.org/docs/connectors/source/FtpFile
 - https://seatunnel.apache.org/docs/connectors/source/GcsFile
 - https://seatunnel.apache.org/docs/connectors/source/Github
@@ -336,6 +339,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/GoogleAnalytics4
 - https://seatunnel.apache.org/docs/connectors/source/GoogleBigtable
 - https://seatunnel.apache.org/docs/connectors/source/GooglePubSub
+- https://seatunnel.apache.org/docs/connectors/source/GoogleSearchConsole
 - https://seatunnel.apache.org/docs/connectors/source/GoogleSheets
 - https://seatunnel.apache.org/docs/connectors/source/GraphQL
 - https://seatunnel.apache.org/docs/connectors/source/Greenplum
@@ -685,6 +689,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-google-bigtable
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-google-firestore
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-google-pubsub
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-google-search-console
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-google-sheets
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-graphql
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-hbase
@@ -698,6 +703,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-base
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-datadog
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-feishu
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-freshdesk
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-github
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-gitlab
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-intercom
@@ -917,6 +923,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/FakeSource
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Firebase
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Fluss
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/Freshdesk
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/FtpFile
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GcsFile
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Github
@@ -925,6 +932,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GoogleAnalytics4
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GoogleBigtable
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GooglePubSub
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/GoogleSearchConsole
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GoogleSheets
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GraphQL
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Greenplum
