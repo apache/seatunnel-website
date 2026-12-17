@@ -5301,6 +5301,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/engines/zeta/upgrade</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/engines/zeta/user-command</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
