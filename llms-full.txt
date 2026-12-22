@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1196
+- Total current docs pages: 1200
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -124,6 +124,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-myhours
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-notion
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-onesignal
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-open-data-dc
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-paypal
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-persistiq
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-posthog
@@ -383,6 +384,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/OceanBase
 - https://seatunnel.apache.org/docs/connectors/source/OceanBase-CDC
 - https://seatunnel.apache.org/docs/connectors/source/OneSignal
+- https://seatunnel.apache.org/docs/connectors/source/OpenDataDC
 - https://seatunnel.apache.org/docs/connectors/source/Opengauss-CDC
 - https://seatunnel.apache.org/docs/connectors/source/OpenMldb
 - https://seatunnel.apache.org/docs/connectors/source/Oracle
@@ -724,6 +726,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-myhours
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-notion
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-onesignal
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-open-data-dc
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-paypal
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-persistiq
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-posthog
@@ -983,6 +986,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/OceanBase
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/OceanBase-CDC
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/OneSignal
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/OpenDataDC
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Opengauss-CDC
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/OpenMldb
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Oracle

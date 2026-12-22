@@ -3431,6 +3431,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-open-data-dc</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://seatunnel.apache.org/docs/connectors/changelog/connector-http-paypal</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4722,6 +4727,11 @@
   </url>
   <url>
     <loc>https://seatunnel.apache.org/docs/connectors/source/OneSignal</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://seatunnel.apache.org/docs/connectors/source/OpenDataDC</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
