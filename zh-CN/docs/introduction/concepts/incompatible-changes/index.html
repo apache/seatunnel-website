@@ -17,7 +17,7 @@
 <script>var _paq=window._paq=window._paq||[];_paq.push(["setDoNotTrack",!0]),_paq.push(["disableCookies"]),_paq.push(["trackPageView"]),_paq.push(["enableLinkTracking"]),function(){var a="https://analytics.apache.org/";_paq.push(["setTrackerUrl",a+"matomo.php"]),_paq.push(["setSiteId","65"]);var e=document,p=e.createElement("script"),t=e.getElementsByTagName("script")[0];p.async=!0,p.src=a+"matomo.js",t.parentNode.insertBefore(p,t)}()</script>
 <script src="/js/google_translate_init.js"></script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script><link rel="stylesheet" href="/zh-CN/assets/css/styles.2d325f08.css">
-<link rel="preload" href="/zh-CN/assets/js/runtime~main.a70d1d70.js" as="script">
+<link rel="preload" href="/zh-CN/assets/js/runtime~main.376d2924.js" as="script">
 <link rel="preload" href="/zh-CN/assets/js/main.ff67fbd1.js" as="script">
 </head>
 <body class="navigation-with-keyboard">
@@ -37,9 +37,13 @@ checkpoint/savepoint 恢复及扩缩容，再执行升级。此修改仍要求�
 源端协议和算子拓扑也不同于此前的本地协调器实现及 broadcast/union state 实现。
 这些旧实现生成的 checkpoint 和 savepoint 不支持直接用于升级恢复，当前没有状态迁移适配器。
 <code>--allowNonRestoredState</code> 不是安全迁移方案：保留源端位点但丢弃 schema 进度或等待行，
-可能导致数据丢失或使用错误表结构解释数据。</p><p>请保留旧任务构件和可恢复的 savepoint 用于回滚。建议规划受控切换：向独立目标执行新的全量快照，
-校验表结构和数据后再切换消费者。复用已有目标时必须显式对账并协调目标结构；
-不要简单丢弃状态后从最新源端位点继续。</p><p>增量读取并行度必须为一。Sink 仍支持表间并行，但每张源表只分配给一个 Flink Sink 子任务。
+可能导致数据丢失或使用错误表结构解释数据。</p><p>请保留旧任务构件以及升级前创建的、可恢复的 savepoint 用于回滚。升级到本版本时，仍支持从旧版
+keyed 协议生成的 checkpoint（包括 v0 Split 封装与旧版 7 个 <code>SchemaOperator</code> 状态）恢复；但本版本
+写入的新快照会清空那 7 个旧版状态并仅将按表协议状态写入 <code>schemaEvolutionProtocolState</code>，因此本版本
+生成的 checkpoint 和 savepoint 只能由本版本或更新版本恢复，回滚到旧版二进制必须使用升级前创建的
+savepoint。建议规划受控切换：向独立目标执行新的全量快照，校验表结构和数据后再切换消费者。复用已有目标时
+必须显式对账并协调目标结构；不要简单丢弃状态后从最新源端位点继续。</p><p>增量读取并行度必须为一，且必须开启 Flink checkpointing（启用 schema evolution 的 Flink 流式作业若关闭
+checkpointing，会在启动构图阶段直接报错）。Sink 仍支持表间并行，但每张源表只分配给一个 Flink Sink 子任务。
 连接器要求及共享物理目标表的限制见 <a href="/zh-CN/docs/introduction/configuration/schema-evolution#flink-%E8%B7%AF%E7%94%B1%E4%B8%8E%E6%95%85%E9%9A%9C%E6%81%A2%E5%A4%8D">Flink 路由与故障恢复</a>。</p><h3 class="anchor anchorWithStickyNavbar_LWe7" id="http-sinkarray_mode--true-时每行作为-json-对象发送">Http Sink：<code>array_mode = true</code> 时每行作为 JSON 对象发送<a href="#http-sinkarray_mode--true-时每行作为-json-对象发送" class="hash-link" aria-label="http-sinkarray_mode--true-时每行作为-json-对象发送的直接链接" title="http-sinkarray_mode--true-时每行作为-json-对象发送的直接链接">​</a></h3><ul><li><strong>行为变更：请求体数组的元素是 JSON 对象，而不再是字符串</strong><ul><li><strong>描述</strong>：<code>array_mode = true</code> 时，Http Sink 此前把每行的序列化结果作为字符串加入请求数组，请求体为 <code>[&quot;{\&quot;id\&quot;:1}&quot;,&quot;{\&quot;id\&quot;:2}&quot;]</code>，而不是文档描述的 JSON 数组。现在发送的是 <code>[{&quot;id&quot;:1},{&quot;id&quot;:2}]</code>。自 2.3.11 起的各版本发送的都是字符串数组。<code>array_mode = false</code> 不受影响。</li><li><strong>影响</strong>：此前因请求体格式报错的接口现在可以正常接收。专门适配旧格式、把每个元素再按 JSON 字符串解码的接收方，现在收到的是对象，需要修改。</li><li><strong>迁移指南</strong>：无需修改配置。如果接收方会把数组的每个元素从字符串解码，请改为直接使用该元素。</li></ul></li></ul><h3 class="anchor anchorWithStickyNavbar_LWe7" id="cassandranull-单元格保持为-null">Cassandra：NULL 单元格保持为 NULL<a href="#cassandranull-单元格保持为-null" class="hash-link" aria-label="Cassandra：NULL 单元格保持为 NULL的直接链接" title="Cassandra：NULL 单元格保持为 NULL的直接链接">​</a></h3><ul><li><strong>影响范围</strong>：使用 Cassandra Source 读取 NULL 单元格，或使用 Cassandra Sink 写入 NULL 值的作业。</li><li><strong>行为变化</strong>：Source 以前会把 NULL 的 <code>tinyint</code>、<code>smallint</code>、<code>int</code>、<code>bigint</code>、<code>float</code>、<code>double</code>、
 <code>boolean</code> 读取为 <code>0</code> 或 <code>false</code>，把 NULL 的 <code>list</code>、<code>set</code>、<code>map</code> 读取为空集合；NULL 的 <code>decimal</code>、
 <code>varint</code>、<code>uuid</code>、<code>timeuuid</code>、<code>inet</code>、<code>blob</code> 会导致作业失败。现在 Source 对以上类型都输出 NULL。Sink
@@ -259,7 +263,7 @@ switch 并被原样返回，既不舍入，也没有异常和日志。<code>ABS<
                     <a href="https://github.com/apache/seatunnel" target="_blank" title="GitHub" style="margin-left: 20px;"><svg t="1644553223000" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="6156" width="36" height="36"><path d="M512 12.64c-282.752 0-512 229.216-512 512 0 226.208 146.72 418.144 350.144 485.824 25.6 4.736 35.008-11.104 35.008-24.64 0-12.192-0.48-52.544-0.704-95.328-142.464 30.976-172.512-60.416-172.512-60.416-23.296-59.168-56.832-74.912-56.832-74.912-46.464-31.776 3.52-31.136 3.52-31.136 51.392 3.616 78.464 52.768 78.464 52.768 45.664 78.272 119.776 55.648 148.992 42.56 4.576-33.088 17.856-55.68 32.512-68.48-113.728-12.928-233.28-56.864-233.28-253.024 0-55.904 20-101.568 52.768-137.44-5.312-12.896-22.848-64.96 4.96-135.488 0 0 43.008-13.76 140.832 52.48a491.296 491.296 0 0 1 128.16-17.248c43.488 0.192 87.328 5.888 128.256 17.248 97.728-66.24 140.64-52.48 140.64-52.48 27.872 70.528 10.336 122.592 5.024 135.488 32.832 35.84 52.704 81.536 52.704 137.44 0 196.64-119.776 239.936-233.792 252.64 18.368 15.904 34.72 47.04 34.72 94.816 0 68.512-0.608 123.648-0.608 140.512 0 13.632 9.216 29.6 35.168 24.576C877.472 942.624 1024 750.784 1024 524.64c0-282.784-229.248-512-512-512z" p-id="6157" fill="#909094"></path></svg></a> 
                 </div>
             <div></div></div></div></div></div></footer><button id="st-global-ask-ai-trigger" type="button" class="st-global-ask-ai" aria-label="Ask AI" title="Ask AI"><span class="st-global-ask-ai-button"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.833 14.167 2.5 17.5V4.167C2.5 3.246 3.246 2.5 4.167 2.5h11.666c.921 0 1.667.746 1.667 1.667v8.333c0 .921-.746 1.667-1.667 1.667H5.833Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path><path d="M6.667 7.083h6.666M6.667 10.417h4.166" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg><span>Ask AI</span></span><span class="st-global-ask-ai-dot" aria-hidden="true"></span></button></div>
-<script src="/zh-CN/assets/js/runtime~main.a70d1d70.js"></script>
+<script src="/zh-CN/assets/js/runtime~main.376d2924.js"></script>
 <script src="/zh-CN/assets/js/main.ff67fbd1.js"></script>
 </body>
 </html>
