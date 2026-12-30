@@ -39,6 +39,10 @@ export default function () {
                 <p className="team_desc">{info.security_p_seatunnel_zeta_trust_boundary}</p>
                 {renderList(info.security_model_items)}
 
+                <h3 className="team_title">{info.security_model_connectors_title}</h3>
+                <p className="team_desc">{info.security_p_connectors_trust_boundary}</p>
+                <p className="team_desc">{info.security_p_connectors_scope}</p>
+
                 <h2 className="team_title">{info.deployment_title}</h2>
                 {renderList(info.deployment_items)}
 
