@@ -3,7 +3,7 @@
 - Canonical site: https://seatunnel.apache.org/
 - Source sitemap: https://seatunnel.apache.org/sitemap.xml
 - Source sitemap (zh-CN): https://seatunnel.apache.org/zh-CN/sitemap.xml
-- Total current docs pages: 1202
+- Total current docs pages: 1210
 
 ## English
 - https://seatunnel.apache.org/docs/ai-cli/benchmark
@@ -31,6 +31,7 @@
 - https://seatunnel.apache.org/docs/architecture/plugin-discovery-and-class-loading
 - https://seatunnel.apache.org/docs/architecture/table-schema-and-type-system
 - https://seatunnel.apache.org/docs/architecture/transform-plugin-system
+- https://seatunnel.apache.org/docs/changelog/connector-http-gong
 - https://seatunnel.apache.org/docs/connectors
 - https://seatunnel.apache.org/docs/connectors/cdc-production-cookbook
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-activemq
@@ -114,6 +115,7 @@
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-freshdesk
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-github
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-gitlab
+- https://seatunnel.apache.org/docs/connectors/changelog/connector-http-gong
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-intercom
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-jira
 - https://seatunnel.apache.org/docs/connectors/changelog/connector-http-klaviyo
@@ -339,6 +341,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/GcsFile
 - https://seatunnel.apache.org/docs/connectors/source/Github
 - https://seatunnel.apache.org/docs/connectors/source/Gitlab
+- https://seatunnel.apache.org/docs/connectors/source/Gong
 - https://seatunnel.apache.org/docs/connectors/source/GoogleAds
 - https://seatunnel.apache.org/docs/connectors/source/GoogleAnalytics4
 - https://seatunnel.apache.org/docs/connectors/source/GoogleBigtable
@@ -353,6 +356,7 @@
 - https://seatunnel.apache.org/docs/connectors/source/HiveJdbc
 - https://seatunnel.apache.org/docs/connectors/source/Http
 - https://seatunnel.apache.org/docs/connectors/source/Http-Linear
+- https://seatunnel.apache.org/docs/connectors/source/Hudi
 - https://seatunnel.apache.org/docs/connectors/source/HugeGraph
 - https://seatunnel.apache.org/docs/connectors/source/Iceberg
 - https://seatunnel.apache.org/docs/connectors/source/InfluxDB
@@ -634,6 +638,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/architecture/plugin-discovery-and-class-loading
 - https://seatunnel.apache.org/zh-CN/docs/architecture/table-schema-and-type-system
 - https://seatunnel.apache.org/zh-CN/docs/architecture/transform-plugin-system
+- https://seatunnel.apache.org/zh-CN/docs/changelog/connector-http-gong
 - https://seatunnel.apache.org/zh-CN/docs/connectors
 - https://seatunnel.apache.org/zh-CN/docs/connectors/cdc-production-cookbook
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-activemq
@@ -717,6 +722,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-freshdesk
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-github
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-gitlab
+- https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-gong
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-intercom
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-jira
 - https://seatunnel.apache.org/zh-CN/docs/connectors/changelog/connector-http-klaviyo
@@ -942,6 +948,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GcsFile
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Github
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Gitlab
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/Gong
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GoogleAds
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GoogleAnalytics4
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/GoogleBigtable
@@ -956,6 +963,7 @@
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/HiveJdbc
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Http
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Http-Linear
+- https://seatunnel.apache.org/zh-CN/docs/connectors/source/Hudi
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/HugeGraph
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/Iceberg
 - https://seatunnel.apache.org/zh-CN/docs/connectors/source/InfluxDB
