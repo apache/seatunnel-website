@@ -22,8 +22,13 @@
         "If a deployment admits a user or client to a SeaTunnel management interface, that access should be protected like administrator access."
       ],
       "security_model_connectors_title": "Trust Boundary for All Connectors",
-      "security_p_connectors_trust_boundary": "For all source and sink connectors, SeaTunnel treats the external systems configured for a job and the data and metadata they supply as trusted. For example, a job may use source table names to select target tables or filenames to determine output paths. Anyone who can change those names can then influence where the job writes.",
-      "security_p_connectors_permissions": "Operators are responsible for choosing trusted sources and destinations and controlling who can supply or modify the data and metadata a job uses. Grant connector accounts and the SeaTunnel process only the permissions the job needs.",
+      "security_p_connectors_trust_boundary": "For all source and sink connectors, SeaTunnel assumes that operators trust the external systems they select and the data and metadata those systems supply to the job. Operators are responsible for controlling who can supply or change these inputs, including users and services with no access to SeaTunnel itself.",
+      "security_model_connector_items": [
+        "This trust assumption includes ordinary row values. If a job uses a field to select a target table or partition, or a filename to determine an output path, anyone who controls that value can influence where the job writes. Validate inputs from untrusted producers before the job consumes them.",
+        "With automatic table discovery or schema evolution, source table names, column definitions and comments can shape the destination schema. Limit discovery to trusted schemas and check who can create or alter tables that match a wildcard.",
+        "Connectors can also read metadata from the destination. If a worker uses a target table definition for local processing, restrict changes to that definition to users and services you trust to supply input to the worker."
+      ],
+      "security_p_connectors_permissions": "Connectors use the configured credentials to access external systems. Local operations, including file writes, run with the permissions of the worker process. Some examples use administrator accounts for illustration. In production, use separate source and destination accounts and grant each account and the worker only the permissions the job needs.",
       "deployment_title": "Deployment Recommendations",
       "deployment_items": [
         "Expose only the management endpoints that you intentionally use.",
@@ -67,8 +72,13 @@
         "如果某个部署允许用户或客户端访问 SeaTunnel 管理接口，就应按管理员权限来保护这类访问。"
       ],
       "security_model_connectors_title": "所有连接器的信任边界",
-      "security_p_connectors_trust_boundary": "对于所有源端和目标端连接器，SeaTunnel 都将作业配置的外部系统及其提供的数据和元数据视为可信。例如，作业可以根据源端表名选择目标表，或根据文件名确定输出路径。此时，能够修改这些名称的人也能影响作业的写入位置。",
-      "security_p_connectors_permissions": "部署方负责选择可信的数据源和目标系统，并控制哪些用户或服务可以提供或修改作业使用的数据和元数据。请只授予连接器账号和 SeaTunnel 进程执行作业所需的权限。",
+      "security_p_connectors_trust_boundary": "所有源端和目标端连接器都采用同一信任假设。部署方信任所选的外部系统及其向作业提供的数据和元数据，并负责控制谁能提供或修改这些输入，包括没有 SeaTunnel 访问权限的用户和服务。",
+      "security_model_connector_items": [
+        "信任范围包括普通业务数据。作业可以根据字段值选择目标表或分区，也可以根据文件名确定输出路径。能够控制这些值的人就能影响作业的写入位置。对于来自不可信来源的输入，请在作业读取前完成校验。",
+        "启用表自动发现或表结构演进时，源端的表名、列定义和注释可能影响目标端的表结构。请将发现范围限定在可信的 Schema 内，并检查哪些用户可以创建或修改通配符匹配的表。",
+        "连接器也可能从目标端读取元数据。如果 Worker 使用目标表定义进行本地处理，请仅允许受信任、可向 Worker 提供输入的用户和服务修改该表定义。"
+      ],
+      "security_p_connectors_permissions": "连接器使用配置的凭据访问外部系统，写入本地文件等操作则以 Worker 进程的权限执行。部分示例使用管理员账号演示配置。生产环境中，请为源端和目标端分别配置账号，并且只授予各账号和 Worker 进程执行作业所需的权限。",
       "deployment_title": "部署建议",
       "deployment_items": [
         "只暴露您明确需要使用的管理接口。",
